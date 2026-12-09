@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        h1 {
+            color: blue;
+        }
+
+        h2,
+        h3 {
+            color: #527eaa;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+
+        caption {
+            font-weight: bold;
+            maegin-bottom: 8px;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="home">
+        <h1 class="site-title">เว็บไซต์หน้าแรกของฉัน</h1>
+
+        <nav class="menu">
+            <a href="#home">หน้าแรก</a>
+            <a href="#skills">ทักษะ</a>
+            <a href="contact.html">ติดต่อ</a>
+        </nav>
+    </header>
+    <main>
+    </main>
+    <h2>พอร์ตโฟลิโอของฉัน</h2>
+    <h3>ข้อมูลแนะนำตัวของฉัน</h3>
+
+    <!-- ย่อหน้าแนะนำตัวของฉัน -->
+    <p>
+        ฉันชื่อ นางสาว พัชรดา อ่ำผึ้ง
+        รหัสนิสิต 68160159
+        <li>กำลังศึกษารายวิชา <strong>Front-End Web Development
+            </strong>และสนใจงานด้าน <em>UI/UX</em> เป็นพิเศษ</li>
+    </p>
+
+    <img src="profile.jpg" alt="รูปโปรไฟล์ของฉัน" width="250">
+    </section>
+
+    <section id="skills">
+        <h2>ทักษะที่กำลังศึกษา</h2>
+        <ul class="skill-cards">
+            <li class="skill-card">HTML</li>
+            <li class="skill-card">CSS</li>
+            <li class="skill-card">JavaScript</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>รายวิชาที่ลงทะเบียน</h2>
+
+        <table>
+            <caption>รายวิชาที่ลงทะเบียนภาคเรียนนี้</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">รหัสวิชา</th>
+                    <th scope="col">ชื่อวิชา</th>
+                    <th scope="col">หน่วยกิต</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>88726065</td>
+                    <td>Front-End Web Development</td>
+                    <td>3</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2569 ชื่อของฉัน
+    </footer>
+</body>
+
+</html>
