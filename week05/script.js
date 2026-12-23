@@ -1,9 +1,9 @@
 console.log("เชื่อมไฟล์ Javascript สำเร็จ");
-const fullName = "ชื่อของฉัน";
+const fullName = "พัชรดา อ่ำผึ้ง";
 const favoriteSubjects = ["HTML", "CSS", "JavaScript"];
 let yearsOfStudy = 2;
 
-console.log(`ฉันชื่อ พัชรดา อ่ำผึ้ง ${fullName} กำลังศึกษาปีที่ ${yearsOfStudy}`);
+console.log(`ฉันชื่อ ${fullName} กำลังศึกษาปีที่ ${yearsOfStudy}`);
 
 function getGrade(score) {
   if (score >= 80) {
